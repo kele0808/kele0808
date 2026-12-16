@@ -1,4 +1,6 @@
-# 👋 Hi, I’m Lang
+# 👋 Hi there, I’m Lang Zhao
+
+## 🙋 About Me
 
 I build **AI agents** that work with databases and documents. My main interests are **Text2SQL**, **retrieval-augmented generation (RAG)**, and **agent memory**.
 
